@@ -56,6 +56,11 @@ var NP67_I18N = {
       "post.example-role.p1": "Shows the old role and the new one side by side.",
     ---- end of example posts ---- */
 
+    "post.2026-11-29-official-release-of-the-nptcg.title": "Official release of the NPTCG!",
+    "post.2026-11-29-official-release-of-the-nptcg.p1": "We are glad to announce the release of the virtual official Trading Card Game signed Neuille Prime!",
+    "post.2026-11-29-official-release-of-the-nptcg.p2": "Available now on our <a href=\"https://discord.gg/uu6aJ75XPD\">server</a> under the app [placeholder].",
+    "post.2026-11-29-official-release-of-the-nptcg.p3": "Play a variety of games to earn NP Tokens and win big at the casino so you can open booster packs and collect new cards!",
+
     "post.2026-11-10-gayugi-joins.title": "Gayugi joins the League of Legends roster.",
     "post.2026-11-10-gayugi-joins.p1": "We're proud to announce that Gayugi will be joining us for the next Ligue Poro season.",
 
@@ -209,6 +214,11 @@ var NP67_I18N = {
       "post.example-role.title": "Exemple : changement de rôle",
       "post.example-role.p1": "Affiche l’ancien rôle et le nouveau côte à côte.",
     ---- end of example posts ---- */
+
+    "post.2026-11-29-official-release-of-the-nptcg.title": "Sortie officiel du NPTCG !",
+    "post.2026-11-29-official-release-of-the-nptcg.p1": "Nous sommes heureux de vous Annoncer la sortie du Trading Card Game officiel signé Neuille Prime !",
+    "post.2026-11-29-official-release-of-the-nptcg.p2": "Disponible dès maintenant sur notre <a href=\"https://discord.gg/uu6aJ75XPD\">serveur</a> dans l'application [placeholder].",
+    "post.2026-11-29-official-release-of-the-nptcg.p3": "Jouez a des mini jeux gagnez des NP Tokens et faites fortune au casino dans le but d'obtenir plus de boosters et plus de cartes !",
 
     "post.2026-11-10-gayugi-joins.title": "Gayugi rejoint le roster League of Legends.",
     "post.2026-11-10-gayugi-joins.p1": "Nous sommes fiers d'annoncer que Gayugi va nous rejoindre pour la prochaine saison de la Ligue Poro.",
