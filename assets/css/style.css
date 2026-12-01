@@ -812,6 +812,14 @@ strong { font-weight: 500; }
 .post__content > * + .video,
 .post__content > * + .gallery,
 .post__content > * + .move { margin-top: 24px; }
+.post__content p a {
+  color: var(--paper);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+.post__content p a:hover { color: var(--accent); }
 .post__media { margin-block: 8px 24px; }
 .post__media img { width: 100%; height: auto; border: 1px solid var(--line); background: var(--panel); }
 

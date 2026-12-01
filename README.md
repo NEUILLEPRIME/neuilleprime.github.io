@@ -95,7 +95,7 @@ Current photos: `Enrtarr.webp` (Enrtarr on RL, LoL and staff), `maaple.webp` (ma
 
 ## News posts
 
-Posts live in `news.html` (text in English) and `assets/js/i18n.js` (EN + FR keys). Step-by-step guide and copy-paste templates for every post type (text, text + image, YouTube video, gallery, roster joins / leaves / role change): **[`docs/POSTS.md`](docs/POSTS.md)**. Seven commented-out examples sit in `news.html` for local previews; `YOUR-VIDEO-ID` in the video example is the YouTube video ID to replace.
+Posts live in `news.html` (text in English) and `assets/js/i18n.js` (EN + FR keys). Step-by-step guide and copy-paste templates for every post type (text, text + image, YouTube video, gallery, roster joins / leaves / role change, links inside a post): **[`docs/POSTS.md`](docs/POSTS.md)**. Seven commented-out examples sit in `news.html` for local previews; `YOUR-VIDEO-ID` in the video example is the YouTube video ID to replace.
 
 ## Discord card (Home)
 

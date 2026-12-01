@@ -24,6 +24,29 @@ Good to know:
 - The 7 examples in `news.html` are commented out (`<!-- EXAMPLE: … -->`). To preview one locally, remove its `<!--` and `-->` lines **and** uncomment the matching keys block in `i18n.js` (`/* ---- news: example posts … ---- */`). Comment them again (or delete them) before pushing.
 - When there is no visible post, the page shows "No posts yet. Join the Discord to hear things first."
 
+
+## Links inside a post
+
+Any paragraph can contain links. Two changes compared to a normal paragraph:
+
+1. In `news.html`, use `data-i18n-html` instead of `data-i18n`, and write the link as plain HTML:
+   ```html
+   <p data-i18n-html="post.2026-11-08-my-post.p1">Join our <a href="https://discord.gg/uu6aJ75XPD">Discord</a> to play.</p>
+   ```
+2. In `i18n.js`, write the same `<a href="...">` in both languages, with `\"` around the URL:
+   ```js
+       "post.2026-11-08-my-post.p1": "Join our <a href=\"https://discord.gg/uu6aJ75XPD\">Discord</a> to play.",
+   ```
+   ```js
+       "post.2026-11-08-my-post.p1": "Rejoins notre <a href=\"https://discord.gg/uu6aJ75XPD\">Discord</a> pour jouer.",
+   ```
+
+Rules (the check script enforces them):
+- Write links exactly as `<a href="URL">text</a>`, nothing else inside the `<a …>` tag.
+- English and French must contain the same links in the same order; only the link text is translated.
+- Do not escape the HTML in `news.html` (`&lt;a …&gt;` shows as raw text on the page).
+- Links to another page of the site use `./page.html` or `./news.html#post-…`.
+
 ---
 
 ## 1. Text only

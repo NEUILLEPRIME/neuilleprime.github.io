@@ -73,7 +73,9 @@ for (const [p, html] of Object.entries(pages)) {
     const [, , k, inner] = m;
     need(k);
     for (const [lang, d] of [["en", en], ["fr", fr]])
-      if (k in d && !/<br>|<span class="accent">/.test(d[k])) fail(1, p, `data-i18n-html "${k}" (${lang}) has no <br>/<span class="accent">; use data-i18n`);
+      if (k in d && !/<br>|<span class="accent">|<a href="/.test(d[k])) fail(1, p, `data-i18n-html "${k}" (${lang}) has no <br>/<span class="accent">/<a href>; use data-i18n`);
+    const hrefs = (s) => [...String(s).matchAll(/<a\b[^>]*>/g)].map((t) => { const h = t[0].match(/^<a href="([^"]+)">$/); if (!h) fail(1, p, `"${k}": links must be written exactly <a href="URL">`); return h ? h[1] : ""; }).join(" ");
+    if (k in en && k in fr && hrefs(en[k]) !== hrefs(fr[k])) fail(1, p, `"${k}": en and fr links differ`);
     if (k in en && norm(inner).replace(/<br\s*\/?>/g, "<br>") !== norm(en[k])) fail(2, p, `inline HTML for "${k}" ≠ en`);
   }
   for (const m of html.matchAll(/<[a-zA-Z][^>]*\sdata-i18n-attr="([^"]+)"[^>]*>/g)) {
