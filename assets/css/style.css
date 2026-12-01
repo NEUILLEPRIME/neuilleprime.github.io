@@ -523,6 +523,19 @@ strong { font-weight: 500; }
   .about-teaser__grid { grid-template-columns: minmax(0, 6fr) minmax(0, 4fr); gap: 96px; align-items: start; }
 }
 
+/* ---- Home: NPTCG band ---- */
+.tcg { padding-block: var(--space-m); border-top: 1px solid var(--line); }
+.tcg__grid { display: grid; gap: 48px; }
+.tcg__kicker { color: var(--accent); margin-bottom: 12px; }
+.tcg h2 { font-size: var(--fs-display); margin-bottom: 16px; }
+.tcg__grid p:not(.label) { color: var(--muted); margin-bottom: 32px; }
+.tcg__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
+.tcg__steps .label { color: var(--accent); min-width: 32px; }
+.tcg__steps .stats__row { justify-content: flex-start; }
+@media (min-width: 900px) {
+  .tcg__grid { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 96px; align-items: center; }
+}
+
 /* ---- Home: contact band + live Discord card ---- */
 .contact-band { padding-block: var(--space-m); border-top: 1px solid var(--line); }
 .contact-band__grid { display: grid; gap: 40px; }
