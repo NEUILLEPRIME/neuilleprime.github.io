@@ -145,6 +145,23 @@ Redesigned on 2026-11-10 from the brand assets (banner, Roster Reveal thumbnail,
 
 Staff rows are `<li class="staff-row">` in `#staff` and work the same way.
 
+## Short URLs and their link previews
+
+`/lolroster` and `/tcg` are redirect pages: `lolroster/index.html` and `tcg/index.html`. The preview shown by Discord, X, etc. comes from the `EMBED` block in each file:
+
+| Tag | Shows as |
+|---|---|
+| `og:site_name` | Small line above the title |
+| `og:title` | Title |
+| `og:description` | Text |
+| `og:image` | Image. Full `https://` URL, JPG or PNG, 1200x630 |
+| `theme-color` | Colour of the bar on the left (Discord) |
+| `twitter:card` | `summary_large_image` = large image, `summary` = small thumbnail |
+
+- Custom image: put the file in `assets/img/brand/` and change the `og:image` URL. Give a changed image a new file name, because previews are cached.
+- To test a change in Discord before the cache expires, add `?v=2` (then `?v=3`...) to the link.
+- New short URL: copy one of the folders, rename it, then change the `EMBED` block, `og:url`, and the destination (3 places: refresh tag, script, link).
+
 ## Checks
 
 ```bash
