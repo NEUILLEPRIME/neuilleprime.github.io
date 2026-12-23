@@ -147,7 +147,7 @@ Staff rows are `<li class="staff-row">` in `#staff` and work the same way.
 
 ## Short URLs and their link previews
 
-`/lolroster` and `/tcg` are redirect pages: `lolroster/index.html` and `tcg/index.html`. The preview shown by Discord, X, etc. comes from the `EMBED` block in each file:
+`/lolroster`, `/tcg` and `/discord` are redirect pages: `lolroster/index.html`, `tcg/index.html` and `discord/index.html`. The preview shown by Discord, X, etc. comes from the `EMBED` block in each file:
 
 | Tag | Shows as |
 |---|---|
